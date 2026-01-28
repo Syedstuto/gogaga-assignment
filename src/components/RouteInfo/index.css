@@ -1,0 +1,29 @@
+.route-info {
+  display: flex;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 14px 16px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  font-size: 13px;
+
+}
+
+.route-info strong {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.transfer-btn{
+width: 30px;
+height: 30px;
+border-radius: 8px;
+cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .route-info {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

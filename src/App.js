@@ -1,24 +1,31 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import TopHeader from "./components/TopHeader";
+import Sidebar from "./components/Sidebar";
+import HeaderTabs from "./components/HeaderTabs";
+import PackageTabs from "./components/PackageTabs";
+import SearchFilters from "./components/SearchFilters";
+import RouteInfo from "./components/RouteInfo";
+import FareSummary from "./components/FareSummary";
+import FlightList from "./components/FlightList";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <TopHeader />
+
+      <div className="app-container">
+        <Sidebar />
+
+        <main className="main-content">
+          <HeaderTabs />
+          <PackageTabs />
+          <SearchFilters />
+          <RouteInfo />
+          <FareSummary />
+          <FlightList />
+        </main>
+      </div>
+    </>
   );
 }
 

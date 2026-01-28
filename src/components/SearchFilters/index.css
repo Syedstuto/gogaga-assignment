@@ -1,0 +1,73 @@
+.search-filters {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  margin-bottom: 16px;
+}
+
+.search-filters input,
+.search-filters select {
+  height: 36px;
+  padding: 0 10px;
+  font-size: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+}
+
+.hotel-stars span {
+  font-size: 13px;
+  border: 1px solid #d1d5db;
+  margin: 2px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.hotel-stars .active {
+  background: #111827;
+  color: #ffffff;
+}
+
+.checkbox{
+font-family: 'Times New Roman';
+margin: 2px;
+}
+
+.search-btn {
+  height: 36px;
+  width: 36px;
+  border-radius: 4px;
+  background: #111827;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .search-filters {
+    flex-wrap: wrap;
+  }
+
+  .search-filters input,
+  .search-filters select {
+    flex: 1 1 48%;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-filters {
+    gap: 8px;
+  }
+
+  .search-filters input,
+  .search-filters select {
+    flex: 1 1 100%;
+  }
+
+  .hotel-stars {
+    width: 100%;
+  }
+}

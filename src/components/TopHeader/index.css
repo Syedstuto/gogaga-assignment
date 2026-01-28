@@ -1,0 +1,91 @@
+.top-header {
+  height: 56px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.menu-icon {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.header-logo {
+  height: 50px;
+  width: 110px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.icon {
+  position: relative;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.badges {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  color: #ffffff;
+  font-size: 5px;
+  padding: 2px 5px;
+  border-radius: 10px;
+}
+.filter{
+  color: #22c55e;
+}
+.location{
+  color: darkblue;
+}
+
+.location-bg{
+   background-color: darkblue;
+}
+
+.bell{
+color: red;
+}
+
+.bell-bg{
+background-color: red;
+}
+
+.badges.green {
+  background: #22c55e;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.avatar {
+  border-radius: 50%;
+}
+
+.username {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .username {
+    display: none;
+  }
+}

@@ -1,0 +1,17 @@
+.flight-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.column h3 {
+  margin-bottom: 10px;
+}
+
+
+/* Tablets & below */
+@media (max-width: 1024px) {
+  .flight-list {
+    grid-template-columns: 1fr;
+  }
+}

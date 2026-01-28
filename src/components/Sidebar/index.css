@@ -1,0 +1,151 @@
+/* Container for the sidebar */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background-color: #ffffff; /* Clean white background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-right: 1px solid #e2e8f0;
+  padding: 20px 0;
+  /*overflow-y: auto;  Scroll if list is too long */
+}
+
+/* Section Headers (MENU, USER CONTROL, etc.) */
+.section-label {
+  padding: 15px 25px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b; /* Slate gray */
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Individual Menu Item Wrapper */
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 25px;
+  cursor: pointer;
+  color: #475569; /* Dark gray text */
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Hover Effect */
+.menu-item:hover {
+  background-color: #f8fafc;
+  color: #4338ca; /* Darker blue on hover */
+}
+
+/* Active State (e.g., Dashboard) */
+.menu-item.active {
+  color: #4338ca;
+  font-weight: 600;
+}
+
+.menu-item.active .icon-left {
+  color: #4338ca;
+}
+
+/* Sub-item specific styling (indented) */
+.menu-item.sub-item {
+  padding-left: 45px; /* Indent sub-items */
+}
+
+/* Left side of the item (Icon + Text) */
+.menu-left {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Space between icon and text */
+}
+
+/* Styling the left icon */
+.icon-left {
+  font-size: 18px;
+  color: #64748b; /* Gray icons by default */
+  display: flex;
+  align-items: center;
+}
+
+.menu-item:hover .icon-left {
+  color: #4338ca; /* Turn blue on hover */
+}
+
+.label-text {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Right side of the item (Badge + Arrow) */
+.menu-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-right {
+  color: #94a3b8; /* Light gray for arrows */
+  display: flex;
+  align-items: center;
+}
+
+/* The Green Badge (e.g., 30434) */
+.badge {
+  background-color: #d1fae5; /* Light green bg */
+  color: #059669; /* Dark green text */
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+
+
+
+
+
+
+/* .sidebar {
+  width: 250px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding: 18px;
+}
+
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 18px;
+}
+
+.sidebar li {
+  padding: 9px 0;
+  font-size: 14px;
+  cursor: pointer;
+  color: #374151;
+}
+
+.sidebar li.active {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.sidebar h1 {
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #9ca3af;
+  margin: 18px 0 8px;
+}
+
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+} */

@@ -1,0 +1,42 @@
+.fare-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #0f172a 0%, #1d4ed8 100%);
+  color: #ffffff;
+  padding: 18px 20px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+.money{
+  padding-left: 30px;
+}
+.fare-summary p {
+  margin: 2px 0;
+  font-size: 13px;
+}
+
+.total-fare p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+
+.last-money{
+font-family: 'Times New Roman';
+font-size: 28px;
+font-weight: bolder;
+color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .fare-summary {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .total-fare {
+    align-self: flex-end;
+  }
+}
